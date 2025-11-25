@@ -56,6 +56,7 @@ Install the systemd user unit and enable it.
 
 ```bash
 wget https://raw.githubusercontent.com/AvengeMedia/danksearch/refs/heads/master/assets/dsearch.service
+mkdir -p ~/.config/systemd/user
 mv dsearch.service ~/.config/systemd/user
 systemctl --user enable --now dsearch
 ```
